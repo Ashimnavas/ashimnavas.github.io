@@ -10,7 +10,7 @@
 <body id="home">
 <header>
 <a class="brand" href="#home" aria-label="Ashim home">AN</a>
-<nav><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Work</a></nav>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#experience">Work</a><a href="#projects">Projects</a></nav>
 <a class="button dark" href="#contact">Let's talk <span>↗</span></a>
 </header>
 <main>
@@ -82,7 +82,23 @@ tabs.forEach((tab, index) => {
 document.querySelectorAll('a[href="#experience"]').forEach(link => {
   link.onclick = () => selectTab(tabs[0])
 })
-</script><section id="contact">
+</script>
+<section id="projects" aria-labelledby="budgeter-title">
+  <div class="label">Projects</div>
+  <div class="budgeter-feature">
+    <div>
+      <img src="bud.svg" alt="Bud logo" width="76" height="76">
+      <h2 id="budgeter-title">Budgeter</h2>
+      <p>I built Budgeter to see what I earned, what I spent and which bills are due next. It tracks debt payments and savings goals alongside daily expenses, even offline.</p>
+      <small>Personal finance &nbsp; / &nbsp; Web &amp; Android</small>
+    </div>
+    <div class="budgeter-screens">
+      <a href="budgeter-home.png"><img loading="lazy" src="budgeter-home.png" width="780" height="1640" alt="Budgeter dashboard with sample income, expenses and daily activity">Home &#8599;</a>
+      <a href="budgeter-cashflow.png"><img loading="lazy" src="budgeter-cashflow.png" width="780" height="1640" alt="Budgeter monthly cashflow with sample transactions and category filters">Cashflow &#8599;</a>
+    </div>
+  </div>
+</section>
+<section id="contact">
   <div class="label">Contact</div>
   <h2>Let's talk.</h2>
   <p>Have a role or project in mind? Send me an email.</p>
